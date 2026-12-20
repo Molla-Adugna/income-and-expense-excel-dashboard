@@ -59,7 +59,7 @@ The dashboard includes the following charts and visuals:
 
 ## 📸 Preview
 
-> 📷 *A screenshot of Excel Dashboard* ![alt text](<Income and Expense Dashboar.png>)  
+> 📷 *A screenshot of Excel Dashboard* ![alt text](https://github.com/Molla-Adugna/income-and-expense-excel-dashboard/blob/main/Assets/1.jpeg?raw=true)  
 >
 
 ---
